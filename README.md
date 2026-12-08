@@ -10,7 +10,7 @@ Enterprise AI • Intelligent Workflows • Security-minded Design
 ![Showcase](https://img.shields.io/badge/REPOSITORY-Public%20Showcase-19b8ad?style=for-the-badge)
 ![Source](https://img.shields.io/badge/PRODUCTION%20SOURCE-Not%20Included-64748b?style=for-the-badge)
 
-[Explore the project](#project-overview) · [View the demo](#interactive-showcase) · [Architecture](#conceptual-architecture)
+[**Launch the interactive showcase ↗**](https://mostafa-el-gazar.github.io/egyptrol-ai-showcase/) · [Project overview](#project-overview) · [Architecture](#conceptual-architecture)
 
 </div>
 
@@ -24,7 +24,7 @@ This repository is a portfolio showcase. It presents the product concept and rep
 
 <img src="docs/assets/demo.gif" width="100%" alt="Animated mockup of four fictional workflow examples">
 
-The static showcase in [docs/index.html](docs/index.html) contains animated visuals and interactive examples using fictional data. These examples illustrate intended workflows and are not recordings of the production system. The animated mockup above is an independently designed illustration, not a production screenshot.
+The [live interactive showcase](https://mostafa-el-gazar.github.io/egyptrol-ai-showcase/) contains animated visuals and interactive examples using fictional data. These examples illustrate intended workflows and are not recordings of the production system. The animated mockup above is an independently designed illustration, not a production screenshot.
 
 ## Capability areas
 
