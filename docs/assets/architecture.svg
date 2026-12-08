@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-labelledby="title">
+<title id="title">Conceptual enterprise AI architecture</title>
+<defs><linearGradient id="bg"><stop stop-color="#101e35"/><stop offset="1" stop-color="#081220"/></linearGradient><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#41c6bc"/></marker></defs>
+<rect width="1000" height="280" rx="18" fill="url(#bg)"/>
+<text x="40" y="43" font-family="Arial,sans-serif" font-size="12" fill="#77dcd3" letter-spacing="3">CONCEPTUAL FLOW</text>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<g fill="#142740" stroke="#31536a"><rect x="35" y="85" width="200" height="105" rx="14"/><rect x="278" y="85" width="200" height="105" rx="14"/><rect x="521" y="85" width="200" height="105" rx="14"/><rect x="764" y="85" width="200" height="105" rx="14"/></g>
+<g fill="#e9f4ff" font-size="18" font-weight="bold"><text x="135" y="131">User experience</text><text x="378" y="131">Access control</text><text x="621" y="131">AI orchestration</text><text x="864" y="131">Workflows</text></g>
+<g fill="#a9b9cc" font-size="13"><text x="135" y="157">Conversation</text><text x="378" y="157">Identity and permissions</text><text x="621" y="157">Context and reasoning</text><text x="864" y="157">Approved actions</text></g>
+<g stroke="#41c6bc" stroke-width="2" marker-end="url(#arrow)"><path d="M242 138H269"/><path d="M485 138H512"/><path d="M728 138H755"/></g>
+<text x="500" y="243" font-size="12" fill="#8ca6b9">Illustrative product flow · Not an internal deployment diagram</text>
+</g></svg>
